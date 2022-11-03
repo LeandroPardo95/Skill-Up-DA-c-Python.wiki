@@ -21,11 +21,11 @@ forked from https://github.com/alkemyTech/Skill-Up-DA-c-Python
 * Detalles en configuración **(PENDIENTE, Naza)**
 
 ### Nombre de los archivos .sql
-* Se discutio entre todos los miembres del grupo de que forma nombrar los archivos que contienen las consultas sql.
-* Se acordaron los siguientes criterios:
+Se discutio entre todos los miembres del grupo de que forma nombrar los archivos que contienen las consultas sql.
+Se acordaron los siguientes criterios:
 - Debe comenzar con las letras (en mayuscula) G de grupo y el grupo de universidades al que corresponde la consulta. Por ejemplo: GH.
 - Debe seguir con las letras U o FL según corresponda.
 - Por ultimo el nombre de la universidad a la cual se le hace la consulta en Pascal Case.
-Ejemplo: GGFLCienciasSociales.sql o GHUCine.sql
+- Ejemplo: GGFLCienciasSociales.sql o GHUCine.sql
 
 
