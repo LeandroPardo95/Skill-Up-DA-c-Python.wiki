@@ -9,17 +9,13 @@ Leo armó
 Public
 forked from https://github.com/alkemyTech/Skill-Up-DA-c-Python
 
-Tener en cuenta:
+**Tener en cuenta:**
 
-python decouple
-
-.env en .gitignore
-
-.env.example sin los valores de las variables
+* python decouple
+* .env en .gitignore
+* .env.example sin los valores de las variables
 
 ### Tablero colaborativo:
-Gaby propuso usar Trello, aceptado.
-
-Gaby configuró, invitó y fue importando las tareas del modelo de backlog.
-
-**Detalles en configuración (PENDIENTE, Naza)**
+* Gaby propuso usar Trello, aceptado.
+* Gaby configuró, invitó y fue importando las tareas del modelo de backlog.
+* Detalles en configuración **(PENDIENTE, Naza)**
