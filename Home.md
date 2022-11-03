@@ -1,6 +1,6 @@
 Welcome to the Skill-Up-DA-c-Python wiki!
 
-Grupo P2.
+# # ### Grupo P2.
 Me trae recuerdos de la década de los '80, Uds no habían nacido todavía. Vean en Google.
 Aldo
 
