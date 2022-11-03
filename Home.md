@@ -28,4 +28,6 @@ Gaby propuso usar Trello, aceptado.
 
 Gaby configuró, invitó y fue importando las tareas del modelo de backlog.
 
+**Detalles en configuración (PENDIENTE, Naza)**
+
  
