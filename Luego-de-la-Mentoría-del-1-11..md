@@ -28,4 +28,11 @@ Se acordaron los siguientes criterios:
 - Por ultimo el nombre de la universidad a la cual se le hace la consulta en Pascal Case.
 - Ejemplo: GGFLCienciasSociales.sql o GHUCine.sql
 
+### Columnas de las tablas
+- Traer solo las que haga falta y después procesar en pandas
+- nombre traerla como last_name
+- first_ name crearla con NULL AS
+- age crearla con NULL AS
+
+
 
