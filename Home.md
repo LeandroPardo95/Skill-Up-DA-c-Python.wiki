@@ -1,6 +1,6 @@
 Welcome to the Skill-Up-DA-c-Python wiki!
 
-# # ### Grupo P2.
+# Grupo P2.
 Me trae recuerdos de la década de los '80, Uds no habían nacido todavía. Vean en Google.
 Aldo
 
@@ -18,7 +18,3 @@ python decouple
 .env en .gitignore
 .env.example sin los valores de las variables
 
-Tablero colaborativo:
-Gaby propuso usar Trello, aceptado.
-Gaby configuró, invitó y fue importando las tareas del modelo de backlog.
-Pendiente de ingresar 
