@@ -1,5 +1,3 @@
-## Luego de la Mentoría del 1/11.
-
 ### Repositorio:
 
 Leo armó 
@@ -21,7 +19,7 @@ forked from https://github.com/alkemyTech/Skill-Up-DA-c-Python
 * Detalles en configuración **(PENDIENTE, Naza)**
 
 ### Nombre de los archivos .sql
-Se discutio entre todos los miembres del grupo de que forma nombrar los archivos que contienen las consultas sql.
+Se discutió entre todos les miembres del grupo de que forma nombrar los archivos que contienen las consultas sql.
 Se acordaron los siguientes criterios:
 - Debe comenzar con las letras (en mayuscula) G de grupo y el grupo de universidades al que corresponde la consulta. Por ejemplo: GH.
 - Debe seguir con sus siglas, por ejemplo U o FL.
