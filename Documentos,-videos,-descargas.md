@@ -9,3 +9,11 @@
 [Scrum](https://www.atlassian.com/es/agile/scrum#:~:text=Scrum%20de%20scrums%20es%20una,ejemplos%20de%20Atlassian%20y%20otros.)
 
 [PostgreSQL to_date Function: Convert String to Date](https://www.postgresqltutorial.com/postgresql-date-functions/postgresql-to_date/)
+
+[How to install Astronomer CLI on Windows](https://www.youtube.com/watch?v=PxGhOjJTtc8)
+
+[Apache Airflow - instalación con Astronomer y Docker - [sesión 03]](https://www.youtube.com/watch?v=X35iiVAPtbQ)
+
+## Utiles
+[dbeaver](https://dbeaver.io/download/)
+
