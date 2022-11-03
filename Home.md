@@ -3,6 +3,7 @@ Welcome to the Skill-Up-DA-c-Python wiki!
 # Grupo P2.
 Me trae recuerdos de la década de los '80, Uds no habían nacido todavía. Vean en Google.
 Aldo
+Una de las Coordinadoras había propuesto ponerle un nombre al grupo (PENDIENTE)
 
 1) luego de la Mentoría del 1/11.
 Repositorio:
