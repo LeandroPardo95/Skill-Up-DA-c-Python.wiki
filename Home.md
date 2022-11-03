@@ -4,7 +4,7 @@ Aldo.
 
 Una de las Coordinadoras había propuesto ponerle un nombre al grupo (PENDIENTE)
 
-1) luego de la Mentoría del 1/11.
+**Luego de la Mentoría del 1/11.**
 Repositorio:
 Leo armó 
 [leo9952011](https://github.com/leo9952011)
