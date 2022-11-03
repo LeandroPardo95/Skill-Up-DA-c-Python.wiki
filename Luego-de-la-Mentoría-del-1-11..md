@@ -15,6 +15,7 @@ forked from https://github.com/alkemyTech/Skill-Up-DA-c-Python
 
 ### Tablero colaborativo:
 * Gaby propuso usar Trello, aceptado.
+[https://trello.com/b/998TErpY/sku-alkemy-flujos-de-ejecuci%C3%B3n](https://trello.com/b/998TErpY/sku-alkemy-flujos-de-ejecuci%C3%B3n)
 * Gaby configuró, invitó y fue importando las tareas del modelo de backlog.
 * Detalles en configuración **(PENDIENTE, Naza)**
 
