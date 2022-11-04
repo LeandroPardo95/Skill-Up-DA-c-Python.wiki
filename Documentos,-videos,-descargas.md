@@ -17,5 +17,5 @@
 [Resolución de conflictos en GIT y VSCode](https://www.youtube.com/watch?v=Z1PBoZoQ_pQ)
 
 ## Utiles
-[dbeaver](https://dbeaver.io/download/)
+[DBeaver (cliente SQL)](https://dbeaver.io/download/)
 
