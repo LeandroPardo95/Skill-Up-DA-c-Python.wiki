@@ -14,6 +14,8 @@
 
 [Apache Airflow - instalación con Astronomer y Docker - [sesión 03]](https://www.youtube.com/watch?v=X35iiVAPtbQ)
 
+[Resolución de conflictos en GIT y VSCode](https://www.youtube.com/watch?v=Z1PBoZoQ_pQ)
+
 ## Utiles
 [dbeaver](https://dbeaver.io/download/)
 
