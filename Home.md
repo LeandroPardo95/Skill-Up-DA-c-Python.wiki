@@ -1,10 +1,10 @@
-# Tabla de contenidos
-1. [Introducción](#introduccion)
-2. [[Integrantes]](#integrantes)
-3. [[Workflow]](#workflow)
-4. [[Convenciones adicionales]](#convenciones-adicionales)
-5. [[Recursos]](#recursos)
+Bienvenido a la **wiki** del **Skill Up 31/10 Data Analytics + Python** organizada por *Alkemy*, del *grupo 2*.
 
-## Introducción
+En este skill up tenemos que realizar, de forma grupal, un proyecto que consiste en implementar: una pipeline ETL con datos de distintas Universidades Argentinas utilizando Apache Airflow y un reporte con ciertos KPIs para dichas universidades utilizando jupyter notebooks y pandas. 
 
-Esta es la **wiki** del **Skill Up 31/10 Data Analytics + Python** de *Alkemy*.
+En esta wiki vas a encontrar información sobre:
+
+- los [[integrantes|Integrantes]] de nuestro grupo
+- el [[workflow|Workflow]] que acordamos para completar este challenge
+- las [[convenciones y acuerdos|Convenciones adicionales]] que fuimos definiendo durante el trabajo
+- los [[recursos|Recursos]] que fuimos utilizando para poder completar las tareas del proyecto
