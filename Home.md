@@ -1,6 +1,6 @@
-### Bienvenido a la **wiki** del **Skill Up 31/10 Data Analytics + Python** organizada por *Alkemy*, del *grupo 2*.
+## Bienvenido a la **wiki** del **SKU 31/10 Data Analytics + Python** 💻📊 del *grupo 2*.
 
-En este skill up tenemos que realizar, de forma grupal, un proyecto que consiste en implementar: 
+En este *skill up* tenemos que realizar, de forma grupal, un proyecto que consiste en implementar: 
 - una **pipeline ETL** con datos de distintas Universidades Argentinas, utilizando *Apache Airflow*, y 
 - un **reporte con KPIs** para dichas universidades, utilizando *Jupyter notebooks* y *pandas*. 
 
