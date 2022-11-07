@@ -1,3 +1,10 @@
+# Tabla de contenidos
+1. [Introducción](#introduccion)
+2. [Integrantes](#integrantes)
+3. [Workflow](#workflow)
+4. [Convenciones Adicionales](#convenciones-adicionales)
+5. [Recursos](#recursos)
+
 # Grupo P2
 Una de las Coordinadoras había propuesto ponerle un nombre al grupo **(PENDIENTE)**
 
