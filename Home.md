@@ -8,5 +8,5 @@ En esta wiki vas a encontrar información sobre:
 
 - los [[integrantes|Integrantes]] de nuestro grupo
 - el [[workflow|Workflow]] que acordamos para completar este challenge
-- las [[convenciones|Convenciones adicionales]] y [[acuerdos|Acuerdos]] que fuimos definiendo durante el trabajo
+- las [[convenciones|Convenciones adicionales]] que fuimos definiendo durante el trabajo
 - los [[recursos|Recursos]] que utilizamos para completar las tareas del proyecto
