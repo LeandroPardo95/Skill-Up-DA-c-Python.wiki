@@ -2,6 +2,8 @@
 
 > pondría como viñetas lo que fuimos definiendo sin dar nombres, por ejemplo Se hizo fork del repo base en x, se acordó utilizar trello para > manejar el backlog y se configuró un tablero, e impoprtaron las tareas, etc
 
+> tambien agregaria que decidimos que cada integrante trabajaria con tal grrupo de univs
+
 > tambien diria que decidimos hacer las sprint planning al inicio de cada semana (masomenos cierto :) ) y que luego el cehqueo diario lo > > haciamos por el grupo de whap
 
 ### Repositorio:
