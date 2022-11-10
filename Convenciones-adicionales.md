@@ -22,6 +22,8 @@
 
 ## ➡Branches
 
+> aqui abajo se referian a los nombres de las branches o de las funciones??
+
 * Story 4 Operador Python para extracción? o c/u le pone el que quiere
 * Story 5 Operador Python para transformacion o c/u le pone el que quiere
 * Story 6 Funcion Python pandas para normalizacion? o c/u le pone el que quiere
