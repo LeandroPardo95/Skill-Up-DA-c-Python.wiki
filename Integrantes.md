@@ -1,7 +1,7 @@
 # Grupo P2
 Una de las Coordinadoras había propuesto ponerle un nombre al grupo **(PENDIENTE)**
 
-## Integrantes:
+## 👨‍💻Integrantes
 * Aldo Agunin(B)
 * Gabriela González (G)
 * Juan  (D)
