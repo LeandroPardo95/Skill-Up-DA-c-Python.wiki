@@ -1,4 +1,4 @@
-El Grupo 2 está formado por:
+El **Grupo 2** está formado por:
 
 - Aldo Agunin
 - Gabriela González
