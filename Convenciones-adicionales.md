@@ -1,3 +1,5 @@
+Las convenciones definidas aquí se discutieron y acordaron entre todos les miembres del grupo.
+
 ## 🆎Nombres
 
 ### De archivos
