@@ -1,4 +1,4 @@
-## Inicio
+## 🪧Inicio
 
 - Para iniciar el trabajo se hizo fork del repositorio base.
 
@@ -16,7 +16,7 @@
 
 - Para llevar control de las tareas del backlog, se utilizó la aplicación online Trello. Se creó un [tablero](https://trello.com/b/998TErpY/sku-alkemy-flujos-de-ejecuci%C3%B3n) importando las tareas de la planilla proporcionada, asignándolas a cada miembro del equipo. 
 
-## Luego
+## ⏳Luego
 
 - Al finalizar cada etapa, se acordaba que miembro del equipo sería el encargado de hacer el merge correspondiente de las ramas indivudales a la rama master y subirla a este repositorio remoto en Github.
 
@@ -25,7 +25,7 @@
 - Con el fin de dar un buen seguimiento al proyecto, se mantuvo una constante comunicación entre los miembros del grupo utilizando un servidor propio de discord y un grupo de whatsapp. 
 
 
-## Criterios acordados 
+## 🤝Criterios acordados 
 
 Son tanto acuerdos entre les miembres del grupo, como aclaraciones realizadas por el mentor.
 
