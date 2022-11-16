@@ -1,14 +1,9 @@
-# Grupo P2
-Una de las Coordinadoras había propuesto ponerle un nombre al grupo **(PENDIENTE)**
+El Grupo 2 está formado por:
 
-## 👨‍💻Integrantes
-* Aldo Agunin(B)
-* Gabriela González (G)
-* Juan David Ferreira (D)
-* Leandro Pardo(H)
-* Matías Vozzi (A)
-* Mauro Navarra (C)
-* Nazareno Domínguez (F)
-
-Las letras entre paréntesis son las del grupo de universidades que le toca a cada uno.
+- Aldo Agunin
+- Gabriela González
+- Leandro Pardo
+- Matías Vozzi 
+- Mauro Navarra 
+- Nazareno Domínguez
 
