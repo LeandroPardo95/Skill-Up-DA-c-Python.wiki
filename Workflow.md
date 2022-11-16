@@ -20,6 +20,8 @@
 
 - Al finalizar cada etapa, se acordaba que miembro del equipo sería el encargado de hacer el merge correspondiente de las ramas indivudales a la rama master y subirla a este repositorio remoto en Github.
 
+- En cada sprint planning se acordaban las tareas a realizar en la semana y se definian las custiones pendientes de la semana anterior.
+
 - Se decidió crear esta wiki para registrar principalmente: diferentes criterios acordados, que se definian en base a los problemas que iban surgiendo para realizar las tareas, y los recursos externos utilizados en la resolución de problemas. 
 
 - Con el fin de dar un buen seguimiento al proyecto, se mantuvo una constante comunicación entre los miembros del grupo utilizando un servidor propio de discord y un grupo de whatsapp. 
