@@ -1,4 +1,4 @@
-Las convenciones definidas aquí se discutieron y acordaron entre todos les miembres del grupo.
+Las convenciones definidas aquí se discutieron y acordaron entre les miembres del grupo.
 
 ## 🆎Nombres
 
