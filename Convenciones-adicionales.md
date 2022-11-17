@@ -18,7 +18,7 @@ Las convenciones definidas aquí se discutieron y acordaron entre les miembres d
 ### De conexiones
 - **Nombre de la conexión Postgres:** `alkemy_db`
 - **Nombre de la conexión S3:** `aws_s3_bucket`
-- **Nombre del bucket S3:** alkemy-nombre abreviado de la universidad. Ejemplo: `alkemy-GF`
+- **Nombre del bucket S3:** alkemy-nombre abreviado de la universidad. Ejemplo: `alkemy-gf`
 
 ## ⚙Configuraciones
 - **Ubicación de los logs:** localmente en `dags/logs` y en el contenedor en `airflow/mylogs` 
